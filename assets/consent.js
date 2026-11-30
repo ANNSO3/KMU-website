@@ -247,7 +247,7 @@ var GA_MESS_ID = 'G-LWBW3FDEYD';
       kopf.appendChild(haken);
       kopf.appendChild(el('span', 'font: 500 17px/24px ' + FONT + '; color: #242426;', kat.titel));
       if (kat.immerAn) {
-        kopf.appendChild(el('span', 'font: 400 15px/24px ' + FONT + '; color: #9A9CA4;', 'immer aktiv'));
+        kopf.appendChild(el('span', 'font: 400 15px/24px ' + FONT + '; color: #63666E;', 'immer aktiv'));
       }
 
       zeile.appendChild(kopf);
