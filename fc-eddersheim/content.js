@@ -27,6 +27,7 @@ window.FCE = {
     { text: "Jugend",       ziel: "#mitmachen" },
     { text: "Sponsoring",   ziel: "#sponsoring" },
     { text: "Termine",      ziel: "#heimspiel" },
+    { text: "Shop",         ziel: "#shop" },
     { text: "Kontakt",      ziel: "#kontakt" }
   ],
 
