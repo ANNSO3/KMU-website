@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>FC 1931 Eddersheim – Startseiten-Entwurf</title>
+  <meta name="description" content="Entwurf für die neue Startseite des FC 1931 Eddersheim e.V.">
+  <link rel="icon" href="assets/img/wappen.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/img/wappen-weiss.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="assets/fonts/bebas-neue-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <div class="entwurf-hinweis" role="note">
+    Entwurf. Nicht die offizielle Website. Inhalte mit <span class="badge">Beispiel</span> sind erfunden oder noch zu prüfen.
+  </div>
+
+  <header class="kopf" id="kopf">
+    <nav class="metaleiste" aria-label="Social Media">
+      <ul class="metaleiste__liste" id="metaleiste"></ul>
+    </nav>
+    <div class="kopf__innen">
+      <a class="marke" href="#inhalt" aria-label="FC 1931 Eddersheim, zum Seitenanfang">
+        <img class="marke__wappen" src="assets/img/wappen-weiss.svg" alt="" width="806" height="1000">
+        <span class="marke__text">
+          <span class="marke__name" data-feld="verein.name"></span>
+        </span>
+      </a>
+
+      <nav class="hauptnav" aria-label="Hauptnavigation">
+        <ul class="hauptnav__liste" id="hauptnav-liste"></ul>
+      </nav>
+
+      <div class="kopf__aktionen">
+        <a class="knopf knopf--rand-hell knopf--klein" href="#heimspiel">
+          <span><span class="nur-breit">Nächstes </span>Heimspiel</span>
+        </a>
+        <a class="knopf knopf--hell knopf--klein nur-ab-tablet" href="#mitmachen">Mitglied werden</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menue" id="burger">
+          <span class="burger__linien" aria-hidden="true"></span>
+          <span class="sr-only">Menü</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="menue" id="menue" hidden>
+      <nav aria-label="Menü">
+        <ul class="menue__liste" id="menue-liste"></ul>
+      </nav>
+      <a class="knopf knopf--hell" href="#mitmachen">Mitglied werden</a>
+      <ul class="menue__social" id="menue-social" aria-label="Social Media"></ul>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <h1 class="sr-only">FC 1931 Eddersheim e.V.</h1>
+
+    <!-- 1 News-Karussell -->
+    <section class="news" id="news" aria-labelledby="news-titel">
+      <div class="news__buehne" aria-hidden="true"></div>
+      <h2 class="sr-only" id="news-titel">Neues vom FCE</h2>
+      <div class="karussell" id="karussell" role="region" aria-roledescription="Karussell" aria-labelledby="news-titel">
+        <div class="karussell__spur" id="karussell-spur"></div>
+        <div class="rahmen karussell__steuerung">
+          <button class="karussell__pfeil" type="button" id="karussell-zurueck" aria-label="Vorherige Meldung">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="karussell__punkte" id="karussell-punkte"></div>
+          <button class="karussell__pfeil" type="button" id="karussell-weiter" aria-label="Nächste Meldung">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <p class="sr-only" aria-live="polite" id="karussell-status"></p>
+      </div>
+    </section>
+
+    <!-- 2 Nächstes Heimspiel -->
+    <section class="heimspiel dunkel" id="heimspiel" aria-labelledby="heimspiel-titel" tabindex="-1">
+      <div class="heimspiel__flutlicht" aria-hidden="true"></div>
+      <div class="rahmen">
+        <h2 class="abschnitt-titel abschnitt-titel--hell" id="heimspiel-titel">Nächstes Heimspiel</h2>
+        <div class="reiter" role="tablist" aria-label="Mannschaft wählen" id="reiter"></div>
+        <div id="reiter-paneele"></div>
+      </div>
+    </section>
+
+    <!-- 3 Tabelle und Spiele -->
+    <section class="widget" id="tabelle" aria-labelledby="widget-titel">
+      <div class="rahmen">
+        <h2 class="abschnitt-titel" id="widget-titel">Tabelle und Spiele</h2>
+        <div class="widget__raster" id="widget-raster"></div>
+        <p class="widget__hinweis" id="widget-hinweis"></p>
+      </div>
+    </section>
+
+    <!-- 4 Website-Partner -->
+    <section class="partner" id="partner" aria-labelledby="partner-titel">
+      <div class="rahmen">
+        <h2 class="abschnitt-titel" id="partner-titel">Website-Partner</h2>
+        <div class="partner__oben" id="partner-oben"></div>
+        <h3 class="partner__unter">Premium Partner</h3>
+        <ul class="logo-raster" id="partner-premium"></ul>
+        <ul class="partner__weitere" id="partner-weitere"></ul>
+        <p class="partner__alle" id="partner-alle"></p>
+      </div>
+    </section>
+
+    <!-- 4b Sponsoring-Aufruf -->
+    <section class="sponsoring dunkel" id="sponsoring" aria-labelledby="sponsoring-titel">
+      <div class="rahmen" id="sponsoring-inhalt"></div>
+    </section>
+
+    <!-- 5 Vereinszeitung -->
+    <section class="zeitung" id="zeitung" aria-labelledby="zeitung-titel">
+      <div class="rahmen zeitung__raster" id="zeitung-inhalt"></div>
+    </section>
+
+    <!-- 6 Mitmachen -->
+    <section class="mitmachen" id="mitmachen" aria-labelledby="mitmachen-titel">
+      <div class="rahmen">
+        <h2 class="abschnitt-titel" id="mitmachen-titel">Mitmachen beim FCE</h2>
+        <ul class="mitmachen__raster" id="mitmachen-raster"></ul>
+      </div>
+    </section>
+
+    <!-- 7 Social Media -->
+    <section class="social" id="social" aria-labelledby="social-titel">
+      <div class="rahmen social__raster" id="social-inhalt"></div>
+    </section>
+  </main>
+
+  <!-- 8 Footer -->
+  <footer class="fuss dunkel" id="kontakt">
+    <div class="rahmen" id="fuss-inhalt"></div>
+  </footer>
+
+  <noscript><p class="rahmen">Dieser Entwurf braucht JavaScript, um die Inhalte aus content.js anzuzeigen.</p></noscript>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+  <script src="farbtest.js"></script>
+</body>
+</html>

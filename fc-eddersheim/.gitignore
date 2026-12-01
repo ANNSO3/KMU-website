@@ -1,0 +1,11 @@
+# Originale Videos ausschließen (Cloudflare Pages: max. 25 MiB pro Datei)
+*_original*.mp4
+# Originale und Notizen nicht veröffentlichen
+assets/original/
+*.pdf
+prompt_*.md
+README.md
+# Systemdateien
+.DS_Store
+Thumbs.db
+desktop.ini
