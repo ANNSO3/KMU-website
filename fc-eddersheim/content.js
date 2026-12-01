@@ -24,11 +24,11 @@ window.FCE = {
   navigation: [
     { text: "Verein",       ziel: "https://www.fc-eddersheim.de/chronik.html" },
     { text: "Mannschaften", ziel: "https://www.fc-eddersheim.de/mannschaft_1.html" },
-    { text: "Jugend",       ziel: "#mitmachen" },
-    { text: "Sponsoring",   ziel: "#sponsoring" },
+    { text: "Jugend",       ziel: "https://www.fc-eddersheim.de/spielbetrieb_j.html" },
+    { text: "Sponsoring",   ziel: "https://www.fc-eddersheim.de/sponsoren.html" },
     { text: "Termine",      ziel: "#heimspiel" },
     { text: "Shop",         ziel: "#shop" },
-    { text: "Kontakt",      ziel: "#kontakt" }
+    { text: "Kontakt",      ziel: "https://www.fc-eddersheim.de/kontakt.html" }
   ],
 
   /* News-Karussell. Die Karte mit start: true ist beim Laden in der Mitte. */
